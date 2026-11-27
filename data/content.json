@@ -1,0 +1,44 @@
+[
+  {
+    "context": "Follow-up email",
+    "en": "Could you please share an update on this?",
+    "ar": "هل يمكنك مشاركة آخر المستجدات بهذا الخصوص؟",
+    "example": "Hi Sara, could you please share an update on the invoice?",
+    "example_ar": "مرحبًا سارة، هل يمكنك مشاركة آخر المستجدات بخصوص الفاتورة؟"
+  },
+  {
+    "context": "Follow-up email",
+    "en": "I'd like to follow up on my previous email.",
+    "ar": "أودّ المتابعة بخصوص رسالتي السابقة.",
+    "example": "I'd like to follow up on my previous email about the contract.",
+    "example_ar": "أودّ المتابعة بخصوص رسالتي السابقة عن العقد."
+  },
+  {
+    "context": "Sending a file",
+    "en": "Please find the attached report.",
+    "ar": "تجد مرفقًا التقرير.",
+    "example": "Please find the attached report for October.",
+    "example_ar": "تجد مرفقًا تقرير شهر أكتوبر."
+  },
+  {
+    "context": "Interview",
+    "en": "I learn quickly and I take ownership of my work.",
+    "ar": "أتعلّم بسرعة وأتحمّل مسؤولية عملي.",
+    "example": "In my last role I learned a new tool in a week and owned the reports.",
+    "example_ar": "في وظيفتي السابقة تعلّمت أداة جديدة في أسبوع وتولّيت مسؤولية التقارير."
+  },
+  {
+    "context": "Meeting",
+    "en": "Let's schedule a call to align on next steps.",
+    "ar": "دعنا نحدّد مكالمة للاتفاق على الخطوات القادمة.",
+    "example": "Let's schedule a call on Tuesday to align on next steps.",
+    "example_ar": "دعنا نحدّد مكالمة يوم الثلاثاء للاتفاق على الخطوات القادمة."
+  },
+  {
+    "context": "Late reply",
+    "en": "Apologies for the delay in getting back to you.",
+    "ar": "أعتذر عن التأخر في الرد عليك.",
+    "example": "Apologies for the delay in getting back to you. Here is the answer.",
+    "example_ar": "أعتذر عن التأخر في الرد عليك. هذه هي الإجابة."
+  }
+]
